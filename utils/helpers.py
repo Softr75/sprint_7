@@ -1,6 +1,7 @@
 import requests
 import random
 import string
+from utils.data import BASE_URL, COURIERS_URL
 
 def register_new_courier_and_return_login_password():
     def generate_random_string(length):
@@ -20,7 +21,7 @@ def register_new_courier_and_return_login_password():
         "firstName": first_name
     }
 
-    response = requests.post('https://qa-scooter.praktikum-services.ru/api/v1/courier', data=payload)
+    response = requests.post(f'{BASE_URL}{COURIERS_URL}', data=payload)
 
     if response.status_code == 201:
         login_pass.append(login)

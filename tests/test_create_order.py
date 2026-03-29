@@ -7,7 +7,7 @@ from methods.orders_methods import OrderMethods
 @allure.feature("Создание заказа")
 class TestCreateOrder:
 
-    @allure.step("Создаем заказ")
+    @allure.title("Успешное создание заказа")
     @pytest.mark.parametrize("order_data", [ORDER_DATA_1, ORDER_DATA_2])
     def test_create_order(self, courier, order_data):
         _, _ = courier

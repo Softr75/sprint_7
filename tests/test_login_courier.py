@@ -6,7 +6,7 @@ from methods.courier_methods import CourierMethods
 @allure.feature("Логин курьера")
 class TestLogin:
 
-    @allure.step("Курьер авторизуется")
+    @allure.title("Успешный логин курьера")
     def test_login_courier_success(self):
         courier_methods = CourierMethods()
         courier_data, _, _ = courier_methods.create_courier()

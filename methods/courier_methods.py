@@ -10,6 +10,7 @@ class CourierMethods:
         self.url = f"{BASE_URL}{COURIERS_URL}"
         self.headers = {"Content-Type": "application/json"}
 
+    @allure.step("Создаем курьера")
     def create_courier(self):
             login, password, first_name = register_new_courier_and_return_login_password()
             params = {
@@ -35,7 +36,7 @@ class CourierMethods:
         except json.decoder.JSONDecodeError:
             return None, response.status_code
 
-    @allure.step("Удалить курьера")
+    @allure.step("Удаляем курьера")
     def delete_courier(self, courier_id):
         response = requests.delete(f"{self.url}/{courier_id}", headers=self.headers)
         return response.status_code, response.text

@@ -1,0 +1,24 @@
+# Python кэш
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Виртуальное окружение
+env/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Сборки и отчёты
+target/
+allure-results/
+
+# Логи
+*.log
+
+# Системные файлы
+.DS_Store
+Thumbs.db
